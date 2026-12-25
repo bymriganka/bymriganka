@@ -9,7 +9,7 @@
   <a href="https://clawdbuilder.github.io/Mriganka-Mondal-Resume-Backend-SWE.pdf"><img src="https://img.shields.io/badge/BACKEND_SWE-PDF-1C1C19?style=for-the-badge&labelColor=2C2D28" alt="Backend SWE Resume PDF" /></a>
   <a href="https://clawdbuilder.github.io/Mriganka-Mondal-Resume-Applied-AI.pdf"><img src="https://img.shields.io/badge/APPLIED_AI-PDF-1C1C19?style=for-the-badge&labelColor=2C2D28" alt="Applied AI Resume PDF" /></a>
   <a href="https://linkedin.com/in/dev-mriganka"><img src="https://img.shields.io/badge/LINKEDIN-Connect-1C1C19?style=for-the-badge&labelColor=2C2D28" alt="LinkedIn" /></a>
-  <a href="mailto:mrigankamondal10@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-1C1C19?style=for-the-badge&labelColor=2C2D28" alt="Email" /></a>
+  <a href="mailto:mriganka.mondal.dev@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-1C1C19?style=for-the-badge&labelColor=2C2D28" alt="Email" /></a>
 </p>
 
 <br />
