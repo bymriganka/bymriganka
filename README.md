@@ -1,21 +1,21 @@
 <p align="center">
-  <a href="https://clawdbuilder.github.io/">
+  <a href="https://bymriganka.github.io/">
     <img src="./assets/hero-banner.svg" alt="Mriganka Mondal — Build Fast. Fail Closed. Backend Distributed Systems & Applied AI Engineer" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://clawdbuilder.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-clawdbuilder.github.io_↗-E6F438?style=for-the-badge&labelColor=131311" alt="Live Portfolio" /></a>
-  <a href="https://clawdbuilder.github.io/Mriganka-Mondal-Resume-Backend-SWE.pdf"><img src="https://img.shields.io/badge/BACKEND_SWE-PDF-1C1C19?style=for-the-badge&labelColor=2C2D28" alt="Backend SWE Resume PDF" /></a>
-  <a href="https://clawdbuilder.github.io/Mriganka-Mondal-Resume-Applied-AI.pdf"><img src="https://img.shields.io/badge/APPLIED_AI-PDF-1C1C19?style=for-the-badge&labelColor=2C2D28" alt="Applied AI Resume PDF" /></a>
-  <a href="https://linkedin.com/in/dev-mriganka"><img src="https://img.shields.io/badge/LINKEDIN-Connect-1C1C19?style=for-the-badge&labelColor=2C2D28" alt="LinkedIn" /></a>
+  <a href="https://bymriganka.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-bymriganka.github.io_↗-E6F438?style=for-the-badge&labelColor=131311" alt="Live Portfolio" /></a>
+  <a href="https://bymriganka.github.io/Mriganka-Mondal-Resume-Backend-SWE.pdf"><img src="https://img.shields.io/badge/BACKEND_SWE-PDF-1C1C19?style=for-the-badge&labelColor=2C2D28" alt="Backend SWE Resume PDF" /></a>
+  <a href="https://bymriganka.github.io/Mriganka-Mondal-Resume-Applied-AI.pdf"><img src="https://img.shields.io/badge/APPLIED_AI-PDF-1C1C19?style=for-the-badge&labelColor=2C2D28" alt="Applied AI Resume PDF" /></a>
+  <a href="https://linkedin.com/in/bymriganka"><img src="https://img.shields.io/badge/LINKEDIN-Connect-1C1C19?style=for-the-badge&labelColor=2C2D28" alt="LinkedIn" /></a>
   <a href="mailto:mriganka.mondal.dev@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-1C1C19?style=for-the-badge&labelColor=2C2D28" alt="Email" /></a>
 </p>
 
 <br />
 
 <p align="center">
-  <a href="https://clawdbuilder.github.io/work/jig/">
+  <a href="https://bymriganka.github.io/work/jig/">
     <img src="./assets/jig-architecture.svg" alt="How every tool call runs through Jig: Pluggable Agents -> Jig Policy Floor & MCP Gateway -> ALLOW / ASK / DENY + jig lens, jig-bedrock, muster" width="100%" />
   </a>
 </p>
@@ -28,9 +28,9 @@
 
 | Repository | Architecture & Scope | Stack | Live Interactive Demo |
 | :--- | :--- | :--- | :--- |
-| **[jig-next](https://github.com/ClawdBuilder/jig-next)** | Agent-agnostic **policy engine, OS sandbox, and MCP gateway** — fail-closed safety floor, SHA-256-fingerprinted diff approvals, secrets by reference, PII masking, commit-pinned push/PR gates, and OpenTelemetry audit export (`jig lens`). | `TypeScript` · `Node.js` · `MCP` · `OTel` | **[Try Policy Gate ↗](https://clawdbuilder.github.io/work/jig/)** |
-| **[jig-bedrock](https://github.com/ClawdBuilder/jig-bedrock)** | AWS Bedrock provider layer with tagged inference-profile discovery, cache-friendly routing, SSO recovery, and live session budget telemetry. | `TypeScript` · `AWS Bedrock` · `Claude` | **[Cache Replay Study ↗](https://clawdbuilder.github.io/work/bedrock-agent/)** |
-| **[muster](https://github.com/ClawdBuilder/muster)** | Single-binary **Rust CLI & Ratatui TUI** (Windows, Linux, WSL) that inventories PATH tools across 7 package managers, safely updates or adopts binaries, and never executes unidentified files. | `Rust` · `Ratatui` · `CLI/TUI` · `SHA-256` | **[Try Roll Call ↗](https://clawdbuilder.github.io/work/muster/)** |
+| **[jig-next](https://github.com/bymriganka/jig-next)** | Agent-agnostic **policy engine, OS sandbox, and MCP gateway** — fail-closed safety floor, SHA-256-fingerprinted diff approvals, secrets by reference, PII masking, commit-pinned push/PR gates, and OpenTelemetry audit export (`jig lens`). | `TypeScript` · `Node.js` · `MCP` · `OTel` | **[Try Policy Gate ↗](https://bymriganka.github.io/work/jig/)** |
+| **[jig-bedrock](https://github.com/bymriganka/jig-bedrock)** | AWS Bedrock provider layer with tagged inference-profile discovery, cache-friendly routing, SSO recovery, and live session budget telemetry. | `TypeScript` · `AWS Bedrock` · `Claude` | **[Cache Replay Study ↗](https://bymriganka.github.io/work/bedrock-agent/)** |
+| **[muster](https://github.com/bymriganka/muster)** | Single-binary **Rust CLI & Ratatui TUI** (Windows, Linux, WSL) that inventories PATH tools across 7 package managers, safely updates or adopts binaries, and never executes unidentified files. | `Rust` · `Ratatui` · `CLI/TUI` · `SHA-256` | **[Try Roll Call ↗](https://bymriganka.github.io/work/muster/)** |
 
 <br />
 
@@ -54,12 +54,12 @@
 </p>
 
 **Focus:** Distributed backend systems (idempotent state machines, concurrency, distributed caching, event messaging) · Applied AI infrastructure (fail-closed agent governance, MCP gateways, prompt-cache economics, empirical evals).  
-**Production case studies & full engineering record:** **[clawdbuilder.github.io ↗](https://clawdbuilder.github.io/)**
+**Production case studies & full engineering record:** **[bymriganka.github.io ↗](https://bymriganka.github.io/)**
 
 <br />
 
 <p align="center">
-  <a href="https://clawdbuilder.github.io/">
+  <a href="https://bymriganka.github.io/">
     <img src="./assets/footer-bar.svg" alt="Systems that hold up. Agents that stay bounded. — Mriganka Mondal" width="100%" />
   </a>
 </p>

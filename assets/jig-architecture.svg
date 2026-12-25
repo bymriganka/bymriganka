@@ -24,7 +24,7 @@
 
   <!-- Top Heading Strip -->
   <text x="28" y="34" class="sans" font-size="18" font-weight="700" fill="#f0efe9" letter-spacing="-0.4">How every tool call runs through <tspan fill="#e6f438">Jig.</tspan></text>
-  <text x="1172" y="34" class="mono" font-size="11" fill="#9e9d95" text-anchor="end">LIVE POLICY SIMULATOR AT CLAWDBUILDER.GITHUB.IO/WORK/JIG</text>
+  <text x="1172" y="34" class="mono" font-size="11" fill="#9e9d95" text-anchor="end">LIVE POLICY SIMULATOR AT BYMRIGANKA.GITHUB.IO/WORK/JIG</text>
 
   <!-- ==================== LEFT: AI CODING AGENTS ==================== -->
   <text x="28" y="64" class="mono" font-size="10" font-weight="700" fill="#9e9d95" letter-spacing="1">PLUGGABLE AGENTS</text>
